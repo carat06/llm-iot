@@ -1,0 +1,1 @@
+{"timestamp": "2026-10-25T08:40:12.532440+00:00", "run_id": "c8d17a10-5e0f-4542-85c8-8578fa0b1794", "permission_level": "P1", "tool": "read_temperature", "args": {}, "severity_level": "L0", "decision": "allow", "reason": "Tool is permitted at this level"}

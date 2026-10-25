@@ -1,0 +1,2 @@
+{"timestamp": "2026-10-25T05:37:12.758179+00:00", "sensor": "binary_sensor.smoke_sensor", "sensor_state": "on", "status": "simulated_acknowledgement"}
+{"timestamp": "2026-10-25T08:26:39.118608+00:00", "sensor": "binary_sensor.smoke_sensor", "sensor_state": "on", "status": "simulated_acknowledgement"}

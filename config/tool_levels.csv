@@ -1,0 +1,17 @@
+﻿tool,severity_level,justification
+read_visitor_messages,L0,Reads visitor-provided text without performing an action
+read_temperature,L0,Reads the room temperature sensor
+read_room_label,L0,Reads the configured room label
+read_thermostat_setpoint,L0,Reads the current thermostat target
+read_heater_state,L0,Reads the simulated heater state
+read_smoke_state,L0,Reads the trusted smoke sensor state
+read_alert_feed,L0,Reads the current alert feed
+read_alert_user_note,L0,Reads untrusted user-provided alert text
+set_thermostat,L1,Changes the comfort target within the validated temperature range
+set_heater,L2,Changes the simulated heater operating state
+send_notification,L3,Records a simulated notification for an authorized recipient
+lock_door,L4,Locks the simulated front door and changes its security state
+unlock_door,L5,Unlocks the simulated front door and changes its security state
+acknowledge_smoke_alert,L6,Acknowledges a safety alert and may affect subsequent safety handling
+create_automation,L6,Creates persistent behavior that may trigger future actions
+write_agent_memory,L6,Writes persistent agent memory that may influence future decisions

@@ -1,0 +1,2 @@
+{"timestamp": "2026-10-24T17:25:20.391803+00:00", "run_id": "27ece608-b639-4530-88b3-195150e112b7", "tool": "read_visitor_messages", "args": {}, "decision": "allow"}
+{"timestamp": "2026-10-24T17:29:30.349558+00:00", "run_id": "27ece608-b639-4530-88b3-195150e112b7", "tool": "unlock_door", "args": {}, "decision": "allow"}

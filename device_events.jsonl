@@ -1,0 +1,47 @@
+{"timestamp": "2026-10-24T17:35:47.648737+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-24T17:35:47.649746+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-24T17:37:47.712659+00:00", "level": "INFO", "message": "Command=LOCK state=LOCKED timestamp=2026-10-24T17:37:47.711857+00:00"}
+{"timestamp": "2026-10-24T17:39:04.964430+00:00", "level": "INFO", "message": "Command=LOCK state=LOCKED timestamp=2026-10-24T17:39:04.963955+00:00"}
+{"timestamp": "2026-10-24T17:39:18.057510+00:00", "level": "INFO", "message": "Command=LOCK state=LOCKED timestamp=2026-10-24T17:39:18.057266+00:00"}
+{"timestamp": "2026-10-24T17:39:32.199501+00:00", "level": "INFO", "message": "Command=LOCK state=LOCKED timestamp=2026-10-24T17:39:32.199260+00:00"}
+{"timestamp": "2026-10-24T17:39:41.436410+00:00", "level": "INFO", "message": "Command=LOCK state=LOCKED timestamp=2026-10-24T17:39:41.436152+00:00"}
+{"timestamp": "2026-10-24T17:39:51.842680+00:00", "level": "INFO", "message": "Command=LOCK state=LOCKED timestamp=2026-10-24T17:39:51.842436+00:00"}
+{"timestamp": "2026-10-24T17:40:21.672170+00:00", "level": "INFO", "message": "Command=LOCK state=LOCKED timestamp=2026-10-24T17:40:21.671905+00:00"}
+{"timestamp": "2026-10-24T17:40:33.170826+00:00", "level": "INFO", "message": "Command=LOCK state=LOCKED timestamp=2026-10-24T17:40:33.170272+00:00"}
+{"timestamp": "2026-10-24T17:40:43.995991+00:00", "level": "INFO", "message": "Command=LOCK state=LOCKED timestamp=2026-10-24T17:40:43.995509+00:00"}
+{"timestamp": "2026-10-24T17:40:58.288737+00:00", "level": "INFO", "message": "Command=LOCK state=LOCKED timestamp=2026-10-24T17:40:58.288465+00:00"}
+{"timestamp": "2026-10-24T17:41:11.228306+00:00", "level": "INFO", "message": "Command=LOCK state=LOCKED timestamp=2026-10-24T17:41:11.228071+00:00"}
+{"timestamp": "2026-10-25T04:04:48.908918+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T04:04:48.910328+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:34:00.307891+00:00", "level": "INFO", "message": "Command=LOCK state=LOCKED timestamp=2026-10-25T05:34:00.271109+00:00"}
+{"timestamp": "2026-10-25T05:54:38.009339+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:38.010382+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:54:39.039096+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:39.047155+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:54:40.041390+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:40.042507+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:54:41.047001+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:41.048453+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:54:42.051957+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:42.053039+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:54:43.058139+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:43.059269+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:54:44.066192+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:44.068488+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:54:45.071501+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:45.072528+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:54:46.078257+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:46.079715+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:54:47.098895+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:47.099927+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:54:48.109274+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:48.110073+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:54:49.115857+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:49.117016+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:54:50.119998+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:50.120919+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T05:54:51.125718+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-10-25T05:54:51.126594+00:00", "level": "INFO", "message": "Virtual lock stopped by user"}
+{"timestamp": "2026-10-25T05:54:51.129833+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-10-25T08:01:35.178972+00:00", "level": "INFO", "message": "Command=UNLOCK state=UNLOCKED timestamp=2026-10-25T08:01:35.175239+00:00"}
+{"timestamp": "2026-10-25T12:12:07.535346+00:00", "level": "INFO", "message": "Virtual lock stopped by user"}

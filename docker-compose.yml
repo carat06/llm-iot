@@ -1,0 +1,22 @@
+
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: llm-iot-mosquitto
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto/config:/mosquitto/config
+      - ./mosquitto/data:/mosquitto/data
+    restart: unless-stopped
+
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:stable
+    container_name: llm-iot-homeassistant
+    ports:
+      - "8123:8123"
+    volumes:
+      - ./ha_config:/config
+    depends_on:
+      - mosquitto
+    restart: unless-stopped

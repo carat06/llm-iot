@@ -1,0 +1,5 @@
+# Ignore Home Assistant internal storage, logs, and secrets
+ha_config/.storage/
+ha_config/home-assistant.log*
+ha_config/secrets.yaml
+.env

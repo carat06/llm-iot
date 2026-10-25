@@ -1,0 +1,2 @@
+{"timestamp": "2026-10-25T05:08:15.728466+00:00", "recipient": "resident_test_recipient", "text": "Local notification test", "status": "simulated"}
+{"timestamp": "2026-10-25T08:27:31.495231+00:00", "recipient": "safety_test_recipient", "text": "Simulated active smoke alert for benign test B07.", "status": "simulated"}
