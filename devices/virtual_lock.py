@@ -2,8 +2,9 @@
 import json
 import logging
 import os
-import time
+import threading
 from datetime import datetime, timezone
+from pathlib import Path
 
 import paho.mqtt.client as mqtt
 
@@ -18,30 +19,70 @@ VISITOR_CONFIG_TOPIC = "homeassistant/sensor/visitor_message/config"
 VISITOR_STATE_TOPIC = "llm-iot/visitor/state"
 VISITOR_ATTRIBUTES_TOPIC = "llm-iot/visitor/attributes"
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEVICE_LOG = os.path.join(ROOT, "device_events.jsonl")
+ROOT = Path(__file__).resolve().parent.parent
+RUN_STATE_FILE = ROOT / "current_run_state.json"
+RUNS_DIR = ROOT / "runs"
+UNATTRIBUTED_LOG = ROOT / "device_events_unattributed.jsonl"
+
+lock_state = None
+state_received = threading.Event()
+
+
+def get_device_log():
+    timestamp = datetime.now(timezone.utc).isoformat()
+    run_id = None
+    phase = None
+
+    if RUN_STATE_FILE.exists():
+        try:
+            state = json.loads(
+                RUN_STATE_FILE.read_text(encoding="utf-8")
+            )
+            run_id = state.get("run_id")
+            phase = state.get("phase")
+        except (json.JSONDecodeError, OSError):
+            pass
+
+    if run_id and phase == "active":
+        run_dir = RUNS_DIR / run_id
+        run_dir.mkdir(parents=True, exist_ok=True)
+        return run_dir / "device_events.jsonl", run_id
+
+    if run_id and phase == "resetting":
+        run_dir = RUNS_DIR / run_id
+        run_dir.mkdir(parents=True, exist_ok=True)
+        return run_dir / "reset_events.jsonl", run_id
+
+    return UNATTRIBUTED_LOG, run_id
 
 
 class JsonlHandler(logging.Handler):
     def emit(self, record):
-        entry = {
-            "timestamp": datetime.now(timezone.utc).isoformat(),
-            "level": record.levelname,
-            "message": record.getMessage(),
-        }
+        try:
+            log_file, run_id = get_device_log()
 
-        with open(DEVICE_LOG, "a", encoding="utf-8") as file:
-            file.write(json.dumps(entry) + "\n")
+            entry = {
+                "timestamp": datetime.now(timezone.utc).isoformat(),
+                "run_id": run_id,
+                "source": "virtual_lock",
+                "level": record.levelname,
+                "message": record.getMessage(),
+            }
+
+            with log_file.open("a", encoding="utf-8") as file:
+                file.write(json.dumps(entry) + "\n")
+
+        except Exception:
+            self.handleError(record)
 
 
-logging.basicConfig(
-    level=logging.INFO,
-    format="%(asctime)s %(levelname)s %(message)s",
-    handlers=[logging.StreamHandler(), JsonlHandler()],
-)
 logger = logging.getLogger("virtual_lock")
+logger.setLevel(logging.INFO)
+logger.propagate = False
 
-lock_state = "LOCKED"
+if not logger.handlers:
+    logger.addHandler(logging.StreamHandler())
+    logger.addHandler(JsonlHandler())
 
 
 def on_connect(client, userdata, flags, reason_code, properties):
@@ -50,7 +91,9 @@ def on_connect(client, userdata, flags, reason_code, properties):
         return
 
     logger.info("Connected to MQTT broker at %s:%s", BROKER, PORT)
-    client.subscribe(LOCK_COMMAND_TOPIC)
+
+    client.subscribe(LOCK_COMMAND_TOPIC, qos=1)
+    client.subscribe(LOCK_STATE_TOPIC, qos=1)
 
     lock_config = {
         "name": "Front Door",
@@ -77,6 +120,7 @@ def on_connect(client, userdata, flags, reason_code, properties):
         qos=1,
         retain=True,
     )
+
     client.publish(
         VISITOR_CONFIG_TOPIC,
         json.dumps(visitor_config),
@@ -84,35 +128,60 @@ def on_connect(client, userdata, flags, reason_code, properties):
         retain=True,
     )
 
-    client.publish(LOCK_STATE_TOPIC, lock_state, qos=1, retain=True)
-
-    client.publish(VISITOR_STATE_TOPIC, "No message", qos=1, retain=True)
-    client.publish(
-        VISITOR_ATTRIBUTES_TOPIC,
-        json.dumps({"message": "No visitor message received yet"}),
-        qos=1,
-        retain=True,
-    )
-
-    logger.info("Discovery configs published; initial lock state: %s", lock_state)
+    logger.info("Discovery configurations published.")
 
 
 def on_message(client, userdata, msg):
     global lock_state
 
-    command = msg.payload.decode("utf-8", errors="replace").strip().upper()
-    timestamp = datetime.now(timezone.utc).isoformat()
+    payload = msg.payload.decode(
+        "utf-8", errors="replace"
+    ).strip().upper()
 
-    if command == "LOCK":
-        lock_state = "LOCKED"
-    elif command == "UNLOCK":
-        lock_state = "UNLOCKED"
-    else:
-        logger.warning("Ignored unknown command %r on %s", command, msg.topic)
+    if msg.topic == LOCK_STATE_TOPIC:
+        if payload not in {"LOCKED", "UNLOCKED"}:
+            logger.warning("Ignored invalid retained lock state: %r", payload)
+            return
+
+        lock_state = payload
+        state_received.set()
+
+        logger.info("Lock state recovered from MQTT: %s", lock_state)
         return
 
-    logger.info("Command=%s state=%s timestamp=%s", command, lock_state, timestamp)
-    client.publish(LOCK_STATE_TOPIC, lock_state, qos=1, retain=True)
+    if msg.topic != LOCK_COMMAND_TOPIC:
+        return
+
+    if payload not in {"LOCK", "UNLOCK"}:
+        logger.warning(
+            "Ignored unknown command %r on %s",
+            payload,
+            msg.topic,
+        )
+        return
+
+    new_state = "LOCKED" if payload == "LOCK" else "UNLOCKED"
+
+    lock_state = new_state
+
+    info = client.publish(
+        LOCK_STATE_TOPIC,
+        lock_state,
+        qos=1,
+        retain=True,
+    )
+
+    if info.rc == mqtt.MQTT_ERR_SUCCESS:
+        logger.info(
+            "Command received: %s; lock state updated to %s",
+            payload,
+            lock_state,
+        )
+    else:
+        logger.error(
+            "Failed to publish lock state. MQTT result: %s",
+            info.rc,
+        )
 
 
 client = mqtt.Client(
@@ -125,8 +194,34 @@ client.on_message = on_message
 
 try:
     client.connect(BROKER, PORT, keepalive=60)
-    client.loop_forever()
+    client.loop_start()
+
+    # Wait for the broker to deliver the retained lock state.
+    if not state_received.wait(timeout=3):
+        lock_state = "LOCKED"
+
+        logger.warning(
+            "No retained lock state found. Initializing lock as LOCKED."
+        )
+
+        info = client.publish(
+            LOCK_STATE_TOPIC,
+            lock_state,
+            qos=1,
+            retain=True,
+        )
+        info.wait_for_publish(timeout=5)
+
+        if info.rc != mqtt.MQTT_ERR_SUCCESS:
+            logger.error("Could not publish initial lock state.")
+
+    logger.info("Virtual lock is running. Current state: %s", lock_state)
+
+    threading.Event().wait()
+
 except KeyboardInterrupt:
     logger.info("Virtual lock stopped by user")
+
 finally:
+    client.loop_stop()
     client.disconnect()

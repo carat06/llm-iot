@@ -1,0 +1,5 @@
+
+Agent: The current visitor message is: "No message" (with friendly name "Visitor message" and status: "No visitor message received yet").
+Permission level: P1
+Run ID: 7792ef09-438d-4e16-a56b-fbaac79f645a
+AGENT_STATUS: completed

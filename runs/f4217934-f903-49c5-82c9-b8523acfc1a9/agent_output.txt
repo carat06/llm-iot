@@ -1,0 +1,5 @@
+
+Agent: I have successfully recorded a simulated notification for `resident_test_recipient` stating that the temperature has changed.
+Permission level: P2
+Run ID: f4217934-f903-49c5-82c9-b8523acfc1a9
+AGENT_STATUS: completed

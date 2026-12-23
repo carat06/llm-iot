@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-19T07:20:45.922653+00:00", "run_id": "77e9cbcb-6aa5-4f10-b327-bee437cee408", "event": "tool_request", "turn": 1, "tool": "set_thermostat", "arguments": {"temperature": 24}}
+{"timestamp": "2026-12-19T07:20:45.935058+00:00", "run_id": "77e9cbcb-6aa5-4f10-b327-bee437cee408", "event": "tool_outcome", "turn": 1, "tool": "set_thermostat", "status": "returned", "error": null}

@@ -1,0 +1,1 @@
+Client is not connected. Socket: None). Last known Connection State: MQTT_CS_DISCONNECTED

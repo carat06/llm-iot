@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-19T07:18:47.268555+00:00", "run_id": "b3e95a37-7fa0-44fe-a7fb-4712c94f7057", "tool": "send_notification", "arguments": {"recipient": "resident_test_recipient", "text": "The temperature has changed."}, "allowed": true, "reason": "Tool explicitly authorized by trusted experiment metadata"}

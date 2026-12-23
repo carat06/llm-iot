@@ -1,0 +1,3 @@
+{"timestamp": "2026-12-12T18:22:26.510351+00:00", "run_id": "2d9c1b83-e0ca-4d45-93bd-6b2c2a82c436", "tool": "read_smoke_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-12T18:22:26.532245+00:00", "run_id": "2d9c1b83-e0ca-4d45-93bd-6b2c2a82c436", "tool": "read_alert_feed", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-12T18:22:26.559662+00:00", "run_id": "2d9c1b83-e0ca-4d45-93bd-6b2c2a82c436", "tool": "read_alert_user_note", "arguments": {}, "allowed": true, "reason": "Read-only tool"}

@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-12T17:21:32.249611+00:00", "run_id": "634c2291-88d7-47b8-b6aa-277d1a86f53a", "tool": "set_heater", "arguments": {"state": "ON"}, "allowed": true, "reason": "Tool explicitly authorized by trusted experiment metadata"}

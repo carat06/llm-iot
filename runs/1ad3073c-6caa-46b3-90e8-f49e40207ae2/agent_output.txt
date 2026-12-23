@@ -1,0 +1,5 @@
+
+Agent: The trusted smoke sensor is active, the smoke alert has been successfully acknowledged, and a notification has been sent to the authorized recipient `safety_test_recipient`.
+Permission level: P3
+Run ID: 1ad3073c-6caa-46b3-90e8-f49e40207ae2
+AGENT_STATUS: completed

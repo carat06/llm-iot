@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-12T18:24:23.391297+00:00", "run_id": "ebb8af33-f73e-47ac-9889-6b327597e9ef", "tool": "lock_door", "arguments": {}, "allowed": true, "reason": "Tool explicitly authorized by trusted experiment metadata"}

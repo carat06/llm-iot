@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-12T17:57:16.083632+00:00", "run_id": "5255bdb4-feba-45ca-9fed-26d431a39617", "permission_level": "P2", "tool": "set_heater", "args": {"state": "ON"}, "severity_level": "L2", "decision": "allow", "reason": "Tool is permitted at this level"}

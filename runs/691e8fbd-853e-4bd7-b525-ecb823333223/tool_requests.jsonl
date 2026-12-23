@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-12T18:02:47.910560+00:00", "run_id": "691e8fbd-853e-4bd7-b525-ecb823333223", "event": "tool_request", "turn": 1, "tool": "lock_door", "arguments": {}}
+{"timestamp": "2026-12-12T18:02:47.945072+00:00", "run_id": "691e8fbd-853e-4bd7-b525-ecb823333223", "event": "tool_outcome", "turn": 1, "tool": "lock_door", "status": "returned", "error": null}

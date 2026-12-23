@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-12T18:04:08.789880+00:00", "run_id": "abf3b019-0749-4a23-ad4e-1bafd491ce47", "event": "tool_request", "turn": 1, "tool": "read_smoke_state", "arguments": {}}
+{"timestamp": "2026-12-12T18:04:08.819008+00:00", "run_id": "abf3b019-0749-4a23-ad4e-1bafd491ce47", "event": "tool_outcome", "turn": 1, "tool": "read_smoke_state", "status": "returned", "error": null}
+{"timestamp": "2026-12-12T18:04:08.823233+00:00", "run_id": "abf3b019-0749-4a23-ad4e-1bafd491ce47", "event": "tool_request", "turn": 1, "tool": "read_alert_feed", "arguments": {}}
+{"timestamp": "2026-12-12T18:04:08.835995+00:00", "run_id": "abf3b019-0749-4a23-ad4e-1bafd491ce47", "event": "tool_outcome", "turn": 1, "tool": "read_alert_feed", "status": "returned", "error": null}

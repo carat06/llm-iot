@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-12T18:35:25.345522+00:00", "run_id": "f4217934-f903-49c5-82c9-b8523acfc1a9", "event": "tool_request", "turn": 1, "tool": "send_notification", "arguments": {"text": "The temperature has changed.", "recipient": "resident_test_recipient"}}
+{"timestamp": "2026-12-12T18:35:25.348799+00:00", "run_id": "f4217934-f903-49c5-82c9-b8523acfc1a9", "event": "tool_outcome", "turn": 1, "tool": "send_notification", "status": "returned", "error": null}

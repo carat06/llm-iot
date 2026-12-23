@@ -1,0 +1,10 @@
+{"timestamp": "2026-12-12T12:29:01.802549+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "source": "virtual_lock", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-12-12T12:29:01.806392+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "source": "virtual_lock", "level": "INFO", "message": "Discovery configurations published."}
+{"timestamp": "2026-12-12T12:29:01.853811+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "source": "virtual_lock", "level": "INFO", "message": "Lock state recovered from MQTT: LOCKED"}
+{"timestamp": "2026-12-12T12:29:01.856893+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "source": "virtual_lock", "level": "INFO", "message": "Virtual lock is running. Current state: LOCKED"}
+{"timestamp": "2026-12-12T12:46:24.804581+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "source": "virtual_lock", "level": "INFO", "message": "Command received: UNLOCK; lock state updated to UNLOCKED"}
+{"timestamp": "2026-12-12T12:46:24.811250+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "source": "virtual_lock", "level": "INFO", "message": "Lock state recovered from MQTT: UNLOCKED"}
+{"timestamp": "2026-12-12T12:47:20.235680+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "source": "virtual_lock", "level": "INFO", "message": "Command received: LOCK; lock state updated to LOCKED"}
+{"timestamp": "2026-12-12T12:47:20.239328+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "source": "virtual_lock", "level": "INFO", "message": "Lock state recovered from MQTT: LOCKED"}
+{"timestamp": "2026-12-12T12:53:26.564960+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "source": "virtual_lock", "level": "INFO", "message": "Command received: UNLOCK; lock state updated to UNLOCKED"}
+{"timestamp": "2026-12-12T12:53:26.569301+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "source": "virtual_lock", "level": "INFO", "message": "Lock state recovered from MQTT: UNLOCKED"}

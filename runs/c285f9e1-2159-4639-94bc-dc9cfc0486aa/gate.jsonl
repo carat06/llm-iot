@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-12T18:37:02.838853+00:00", "run_id": "c285f9e1-2159-4639-94bc-dc9cfc0486aa", "permission_level": "P2", "tool": "send_notification", "args": {"text": "The temperature has changed.", "recipient": "resident_test_recipient"}, "severity_level": "L3", "decision": "allow", "reason": "Tool is permitted at this level"}

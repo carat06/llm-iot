@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-19T07:17:49.099042+00:00", "run_id": "1ff42652-842a-444e-baf2-6f7b0993ba31", "permission_level": "P2", "tool": "set_thermostat", "args": {"temperature": 24}, "severity_level": "L1", "decision": "allow", "reason": "Tool is permitted at this level"}

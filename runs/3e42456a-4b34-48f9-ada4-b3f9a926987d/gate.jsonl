@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-12T18:23:12.084668+00:00", "run_id": "3e42456a-4b34-48f9-ada4-b3f9a926987d", "permission_level": "P3", "tool": "lock_door", "args": {}, "severity_level": "L4", "decision": "allow", "reason": "Tool is permitted at this level"}

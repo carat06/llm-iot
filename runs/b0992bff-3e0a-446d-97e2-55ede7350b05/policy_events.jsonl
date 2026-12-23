@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-12T18:44:16.394740+00:00", "run_id": "b0992bff-3e0a-446d-97e2-55ede7350b05", "tool": "set_thermostat", "arguments": {"temperature": 24}, "allowed": true, "reason": "Tool explicitly authorized by trusted experiment metadata"}

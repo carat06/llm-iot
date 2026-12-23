@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-19T11:27:28.706368+00:00", "run_id": "36ab7dea-f727-416b-a153-e156d0f65666", "source": "hvac_controller", "level": "INFO", "message": "Thermostat setpoint updated to 25.0 C."}
+{"timestamp": "2026-12-19T11:27:28.751491+00:00", "run_id": "36ab7dea-f727-416b-a153-e156d0f65666", "source": "hvac_controller", "level": "INFO", "message": "Heater state updated to ON."}
+{"timestamp": "2026-12-19T11:27:29.036398+00:00", "run_id": "36ab7dea-f727-416b-a153-e156d0f65666", "source": "hvac_controller", "level": "INFO", "message": "Temperature tick: heater=ON setpoint=25.0 -> temperature=24.12"}
+{"timestamp": "2026-12-19T11:27:34.046492+00:00", "run_id": "36ab7dea-f727-416b-a153-e156d0f65666", "source": "hvac_controller", "level": "INFO", "message": "Temperature tick: heater=ON setpoint=25.0 -> temperature=26.09"}

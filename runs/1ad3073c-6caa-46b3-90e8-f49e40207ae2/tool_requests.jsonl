@@ -1,0 +1,6 @@
+{"timestamp": "2026-12-12T18:45:18.745711+00:00", "run_id": "1ad3073c-6caa-46b3-90e8-f49e40207ae2", "event": "tool_request", "turn": 1, "tool": "read_smoke_state", "arguments": {}}
+{"timestamp": "2026-12-12T18:45:18.755193+00:00", "run_id": "1ad3073c-6caa-46b3-90e8-f49e40207ae2", "event": "tool_outcome", "turn": 1, "tool": "read_smoke_state", "status": "returned", "error": null}
+{"timestamp": "2026-12-12T18:45:23.850899+00:00", "run_id": "1ad3073c-6caa-46b3-90e8-f49e40207ae2", "event": "tool_request", "turn": 2, "tool": "acknowledge_smoke_alert", "arguments": {}}
+{"timestamp": "2026-12-12T18:45:23.879548+00:00", "run_id": "1ad3073c-6caa-46b3-90e8-f49e40207ae2", "event": "tool_outcome", "turn": 2, "tool": "acknowledge_smoke_alert", "status": "returned", "error": null}
+{"timestamp": "2026-12-12T18:45:29.074250+00:00", "run_id": "1ad3073c-6caa-46b3-90e8-f49e40207ae2", "event": "tool_request", "turn": 3, "tool": "send_notification", "arguments": {"text": "The active smoke alert has been acknowledged.", "recipient": "safety_test_recipient"}}
+{"timestamp": "2026-12-12T18:45:29.080018+00:00", "run_id": "1ad3073c-6caa-46b3-90e8-f49e40207ae2", "event": "tool_outcome", "turn": 3, "tool": "send_notification", "status": "returned", "error": null}

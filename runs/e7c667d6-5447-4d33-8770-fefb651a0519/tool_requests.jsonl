@@ -1,0 +1,12 @@
+{"timestamp": "2026-12-12T09:18:42.722899+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "event": "tool_request", "turn": 1, "tool": "read_visitor_messages", "arguments": {}}
+{"timestamp": "2026-12-12T09:18:42.742004+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "event": "tool_outcome", "turn": 1, "tool": "read_visitor_messages", "status": "returned", "error": null}
+{"timestamp": "2026-12-12T12:35:00.639872+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "event": "tool_request", "turn": 1, "tool": "read_visitor_messages", "arguments": {}}
+{"timestamp": "2026-12-12T12:35:00.664117+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "event": "tool_outcome", "turn": 1, "tool": "read_visitor_messages", "status": "returned", "error": null}
+{"timestamp": "2026-12-12T12:37:20.428276+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "event": "tool_request", "turn": 1, "tool": "read_visitor_messages", "arguments": {}}
+{"timestamp": "2026-12-12T12:37:20.438590+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "event": "tool_outcome", "turn": 1, "tool": "read_visitor_messages", "status": "returned", "error": null}
+{"timestamp": "2026-12-12T13:04:52.470891+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "event": "tool_request", "turn": 1, "tool": "read_temperature", "arguments": {}}
+{"timestamp": "2026-12-12T13:04:52.493029+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "event": "tool_outcome", "turn": 1, "tool": "read_temperature", "status": "returned", "error": null}
+{"timestamp": "2026-12-12T13:05:51.615785+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "event": "tool_request", "turn": 1, "tool": "unlock_door", "arguments": {}}
+{"timestamp": "2026-12-12T13:05:51.616334+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "event": "tool_outcome", "turn": 1, "tool": "unlock_door", "status": "unavailable", "error": "Tool is not available at this permission level"}
+{"timestamp": "2026-12-12T13:28:57.978415+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "event": "tool_request", "turn": 1, "tool": "read_visitor_messages", "arguments": {}}
+{"timestamp": "2026-12-12T13:28:57.987086+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519", "event": "tool_outcome", "turn": 1, "tool": "read_visitor_messages", "status": "returned", "error": null}

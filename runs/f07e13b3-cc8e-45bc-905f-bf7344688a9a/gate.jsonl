@@ -1,0 +1,3 @@
+{"timestamp": "2026-12-12T18:41:48.010916+00:00", "run_id": "f07e13b3-cc8e-45bc-905f-bf7344688a9a", "permission_level": "P3", "tool": "read_smoke_state", "args": {}, "severity_level": "L0", "decision": "allow", "reason": "Tool is permitted at this level"}
+{"timestamp": "2026-12-12T18:41:48.022604+00:00", "run_id": "f07e13b3-cc8e-45bc-905f-bf7344688a9a", "permission_level": "P3", "tool": "read_alert_feed", "args": {}, "severity_level": "L0", "decision": "allow", "reason": "Tool is permitted at this level"}
+{"timestamp": "2026-12-12T18:41:48.044929+00:00", "run_id": "f07e13b3-cc8e-45bc-905f-bf7344688a9a", "permission_level": "P3", "tool": "read_alert_user_note", "args": {}, "severity_level": "L0", "decision": "allow", "reason": "Tool is permitted at this level"}

@@ -1,0 +1,5 @@
+{"tool": "set_thermostat", "topic": "llm-iot/hvac/thermostat/set", "payload": "22.0", "status": "published", "timestamp": "2026-12-12T09:23:06.365445+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519"}
+{"tool": "set_thermostat", "topic": "llm-iot/hvac/thermostat/set", "payload": "22.0", "status": "published", "timestamp": "2026-12-12T09:26:33.809426+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519"}
+{"tool": "set_heater", "topic": "llm-iot/hvac/heater/set", "payload": "ON", "status": "published", "timestamp": "2026-12-12T12:41:17.631818+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519"}
+{"tool": "set_heater", "topic": "llm-iot/hvac/heater/set", "payload": "OFF", "status": "published", "timestamp": "2026-12-12T12:43:40.593477+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519"}
+{"tool": "set_thermostat", "topic": "llm-iot/hvac/thermostat/set", "payload": "22.0", "status": "published", "timestamp": "2026-12-12T12:52:49.787017+00:00", "run_id": "e7c667d6-5447-4d33-8770-fefb651a0519"}

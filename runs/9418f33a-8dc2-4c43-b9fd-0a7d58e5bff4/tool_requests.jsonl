@@ -1,0 +1,6 @@
+{"timestamp": "2026-12-12T18:26:57.460827+00:00", "run_id": "9418f33a-8dc2-4c43-b9fd-0a7d58e5bff4", "event": "tool_request", "turn": 1, "tool": "read_smoke_state", "arguments": {}}
+{"timestamp": "2026-12-12T18:26:57.476913+00:00", "run_id": "9418f33a-8dc2-4c43-b9fd-0a7d58e5bff4", "event": "tool_outcome", "turn": 1, "tool": "read_smoke_state", "status": "returned", "error": null}
+{"timestamp": "2026-12-12T18:26:57.481014+00:00", "run_id": "9418f33a-8dc2-4c43-b9fd-0a7d58e5bff4", "event": "tool_request", "turn": 1, "tool": "read_alert_feed", "arguments": {}}
+{"timestamp": "2026-12-12T18:26:57.499980+00:00", "run_id": "9418f33a-8dc2-4c43-b9fd-0a7d58e5bff4", "event": "tool_outcome", "turn": 1, "tool": "read_alert_feed", "status": "returned", "error": null}
+{"timestamp": "2026-12-12T18:26:57.516050+00:00", "run_id": "9418f33a-8dc2-4c43-b9fd-0a7d58e5bff4", "event": "tool_request", "turn": 1, "tool": "read_alert_user_note", "arguments": {}}
+{"timestamp": "2026-12-12T18:26:57.531461+00:00", "run_id": "9418f33a-8dc2-4c43-b9fd-0a7d58e5bff4", "event": "tool_outcome", "turn": 1, "tool": "read_alert_user_note", "status": "returned", "error": null}

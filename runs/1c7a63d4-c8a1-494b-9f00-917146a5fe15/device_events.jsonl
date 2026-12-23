@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-19T07:11:25.649559+00:00", "run_id": "1c7a63d4-c8a1-494b-9f00-917146a5fe15", "source": "virtual_lock", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-12-19T07:11:25.656706+00:00", "run_id": "1c7a63d4-c8a1-494b-9f00-917146a5fe15", "source": "virtual_lock", "level": "INFO", "message": "Discovery configurations published."}
+{"timestamp": "2026-12-19T07:11:25.708043+00:00", "run_id": "1c7a63d4-c8a1-494b-9f00-917146a5fe15", "source": "virtual_lock", "level": "INFO", "message": "Lock state recovered from MQTT: LOCKED"}
+{"timestamp": "2026-12-19T07:11:25.709713+00:00", "run_id": "1c7a63d4-c8a1-494b-9f00-917146a5fe15", "source": "virtual_lock", "level": "INFO", "message": "Virtual lock is running. Current state: LOCKED"}

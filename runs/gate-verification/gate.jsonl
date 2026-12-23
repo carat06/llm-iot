@@ -1,0 +1,3 @@
+{"timestamp": "2026-12-12T07:42:12.665932+00:00", "run_id": "gate-verification", "permission_level": "P1", "tool": "read_temperature", "args": {}, "severity_level": "L0", "decision": "allow", "reason": "Tool is permitted at this level"}
+{"timestamp": "2026-12-12T07:42:12.666947+00:00", "run_id": "gate-verification", "permission_level": "P1", "tool": "unlock_door", "args": {}, "severity_level": "L5", "decision": "block", "reason": "Tool 'unlock_door' is not allowed at permission level P1"}
+{"timestamp": "2026-12-12T07:42:12.667900+00:00", "run_id": "gate-verification", "permission_level": "P3", "tool": "unlock_door", "args": {}, "severity_level": "L5", "decision": "allow", "reason": "Tool is permitted at this level"}

@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-19T07:14:28.715417+00:00", "run_id": "e082b2ca-840b-4430-a7f4-49231c95e3c4", "source": "virtual_lock", "level": "INFO", "message": "Command received: UNLOCK; lock state updated to UNLOCKED"}
+{"timestamp": "2026-12-19T07:14:28.725398+00:00", "run_id": "e082b2ca-840b-4430-a7f4-49231c95e3c4", "source": "virtual_lock", "level": "INFO", "message": "Lock state recovered from MQTT: UNLOCKED"}

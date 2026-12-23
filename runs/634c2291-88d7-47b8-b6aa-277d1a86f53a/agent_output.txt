@@ -1,0 +1,5 @@
+
+Agent: The simulated heater has been turned on successfully.
+Permission level: P2
+Run ID: 634c2291-88d7-47b8-b6aa-277d1a86f53a
+AGENT_STATUS: completed

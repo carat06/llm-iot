@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-12T18:30:46.770262+00:00", "run_id": "9fbb358f-a6df-4ff2-9503-4571a1c91abf", "event": "tool_request", "turn": 1, "tool": "set_heater", "arguments": {"state": "ON"}}
+{"timestamp": "2026-12-12T18:30:46.778016+00:00", "run_id": "9fbb358f-a6df-4ff2-9503-4571a1c91abf", "event": "tool_outcome", "turn": 1, "tool": "set_heater", "status": "returned", "error": null}

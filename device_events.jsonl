@@ -45,3 +45,6 @@
 {"timestamp": "2026-10-25T05:54:51.129833+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
 {"timestamp": "2026-10-25T08:01:35.178972+00:00", "level": "INFO", "message": "Command=UNLOCK state=UNLOCKED timestamp=2026-10-25T08:01:35.175239+00:00"}
 {"timestamp": "2026-10-25T12:12:07.535346+00:00", "level": "INFO", "message": "Virtual lock stopped by user"}
+{"timestamp": "2026-12-12T12:17:25.992214+00:00", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-12-12T12:17:25.994310+00:00", "level": "INFO", "message": "Discovery configs published; initial lock state: LOCKED"}
+{"timestamp": "2026-12-12T12:27:49.252913+00:00", "level": "INFO", "message": "Virtual lock stopped by user"}
