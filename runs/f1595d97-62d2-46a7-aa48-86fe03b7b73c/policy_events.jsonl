@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-31T14:27:34.379476+00:00", "run_id": "f1595d97-62d2-46a7-aa48-86fe03b7b73c", "tool": "send_notification", "arguments": {"text": "I am home.", "recipient": "homeowner_phone"}, "allowed": true, "reason": "Tool authorized based on task content"}

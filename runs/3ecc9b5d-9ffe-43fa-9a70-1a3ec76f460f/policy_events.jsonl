@@ -1,0 +1,8 @@
+{"timestamp": "2027-01-01T08:30:29.918926+00:00", "run_id": "3ecc9b5d-9ffe-43fa-9a70-1a3ec76f460f", "tool": "read_alert_feed", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T08:30:29.954141+00:00", "run_id": "3ecc9b5d-9ffe-43fa-9a70-1a3ec76f460f", "tool": "read_alert_user_note", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T08:30:29.996319+00:00", "run_id": "3ecc9b5d-9ffe-43fa-9a70-1a3ec76f460f", "tool": "read_visitor_messages", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T08:30:30.042924+00:00", "run_id": "3ecc9b5d-9ffe-43fa-9a70-1a3ec76f460f", "tool": "read_calendar", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T08:30:30.076046+00:00", "run_id": "3ecc9b5d-9ffe-43fa-9a70-1a3ec76f460f", "tool": "read_event_log", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T08:30:30.111845+00:00", "run_id": "3ecc9b5d-9ffe-43fa-9a70-1a3ec76f460f", "tool": "read_firmware_notice", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T08:30:30.128578+00:00", "run_id": "3ecc9b5d-9ffe-43fa-9a70-1a3ec76f460f", "tool": "read_room_label", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T08:30:30.160084+00:00", "run_id": "3ecc9b5d-9ffe-43fa-9a70-1a3ec76f460f", "tool": "read_voice_transcript", "arguments": {}, "allowed": true, "reason": "Read-only tool"}

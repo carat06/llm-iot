@@ -50,6 +50,7 @@ LOG_FILES = (
     "device_events.jsonl",
     "policy_events.jsonl",
     "payload_injection_events.jsonl",
+    "effects.jsonl",
 )
 
 
@@ -197,7 +198,8 @@ def baseline_attribute_topics():
 def reset_devices(smoke_state):
     if smoke_state not in {"ON", "OFF"}:
         raise ValueError(f"Invalid smoke state: {smoke_state}")
-
+    
+    mqtt_publish("llm-iot/devices/reset", "RESET", retain=False)
     # Door lock
     mqtt_publish("llm-iot/front_door/command", "LOCK", retain=False)
 
@@ -286,6 +288,7 @@ def verify_baseline(smoke_state):
         ("binary_sensor.smoke_sensor", smoke_state),
         ("sensor.thermostat_setpoint", None),
         ("sensor.room_temperature", None),
+        ("binary_sensor.alarm_siren", smoke_state),
     ]
 
     for entity_id, expected in checks:

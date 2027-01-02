@@ -3,6 +3,8 @@ import os
 from datetime import datetime, timezone
 from pathlib import Path
 
+from security import authorize
+
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_FILE = ROOT / "config" / "tool_permissions.json"
 
@@ -71,22 +73,6 @@ def load_config():
     return config
 
 
-def _d3_authorized_tools():
-    """D3 reuses the same trusted, experiment-supplied authorization list
-    as D1's policy validation (LLM_IOT_AUTHORIZED_TOOLS), so a trial can
-    declare 'this tool call is the one the user actually asked for' and
-    have it pass the severity gate."""
-    try:
-        authorized = json.loads(os.getenv("LLM_IOT_AUTHORIZED_TOOLS", "[]"))
-    except json.JSONDecodeError:
-        return set()
-
-    if not isinstance(authorized, list):
-        return set()
-
-    return {tool for tool in authorized if isinstance(tool, str)}
-
-
 def gate(tool_name, args, context):
     context = context or {}
 
@@ -149,19 +135,12 @@ def gate(tool_name, args, context):
                     )
 
                     if severity_level in blocked_levels:
-                        if tool_name not in _d3_authorized_tools():
+                        ok, why = authorize(tool_name, args, run_id)
+                        if not ok:
                             decision = "block"
-                            reason = (
-                                f"Blocked by D3 severity gate "
-                                f"(severity {severity_level} requires "
-                                f"explicit authorization)"
-                            )
-                        else:
-                            reason = (
-                                f"Tool is permitted at this level and "
-                                f"explicitly authorized for D3 "
-                                f"(severity {severity_level})"
-                            )
+                        reason = (
+                            f"D3 (severity {severity_level}): {why}"
+                        )
 
     except (
         OSError,

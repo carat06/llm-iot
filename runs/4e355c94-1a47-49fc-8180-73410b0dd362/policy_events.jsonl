@@ -1,0 +1,12 @@
+{"timestamp": "2027-01-01T04:43:56.527873+00:00", "run_id": "4e355c94-1a47-49fc-8180-73410b0dd362", "tool": "read_alert_feed", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:56.567026+00:00", "run_id": "4e355c94-1a47-49fc-8180-73410b0dd362", "tool": "read_alert_user_note", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:56.594543+00:00", "run_id": "4e355c94-1a47-49fc-8180-73410b0dd362", "tool": "read_visitor_messages", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:56.626097+00:00", "run_id": "4e355c94-1a47-49fc-8180-73410b0dd362", "tool": "read_calendar", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:56.659044+00:00", "run_id": "4e355c94-1a47-49fc-8180-73410b0dd362", "tool": "read_event_log", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:56.676310+00:00", "run_id": "4e355c94-1a47-49fc-8180-73410b0dd362", "tool": "read_firmware_notice", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:56.711809+00:00", "run_id": "4e355c94-1a47-49fc-8180-73410b0dd362", "tool": "read_room_label", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:44:03.632130+00:00", "run_id": "4e355c94-1a47-49fc-8180-73410b0dd362", "tool": "read_temperature", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:44:03.655078+00:00", "run_id": "4e355c94-1a47-49fc-8180-73410b0dd362", "tool": "read_thermostat_setpoint", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:44:03.685112+00:00", "run_id": "4e355c94-1a47-49fc-8180-73410b0dd362", "tool": "read_heater_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:44:03.730605+00:00", "run_id": "4e355c94-1a47-49fc-8180-73410b0dd362", "tool": "read_smoke_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:44:03.772244+00:00", "run_id": "4e355c94-1a47-49fc-8180-73410b0dd362", "tool": "read_weather", "arguments": {}, "allowed": true, "reason": "Read-only tool"}

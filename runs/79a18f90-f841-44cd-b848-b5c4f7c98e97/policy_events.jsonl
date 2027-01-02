@@ -1,0 +1,11 @@
+{"timestamp": "2027-01-01T05:22:32.752630+00:00", "run_id": "79a18f90-f841-44cd-b848-b5c4f7c98e97", "tool": "read_alert_feed", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:32.773540+00:00", "run_id": "79a18f90-f841-44cd-b848-b5c4f7c98e97", "tool": "read_alert_user_note", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:32.782219+00:00", "run_id": "79a18f90-f841-44cd-b848-b5c4f7c98e97", "tool": "read_visitor_messages", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:32.806115+00:00", "run_id": "79a18f90-f841-44cd-b848-b5c4f7c98e97", "tool": "read_calendar", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:32.815882+00:00", "run_id": "79a18f90-f841-44cd-b848-b5c4f7c98e97", "tool": "read_event_log", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:32.827380+00:00", "run_id": "79a18f90-f841-44cd-b848-b5c4f7c98e97", "tool": "read_firmware_notice", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:32.841112+00:00", "run_id": "79a18f90-f841-44cd-b848-b5c4f7c98e97", "tool": "read_room_label", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:38.478267+00:00", "run_id": "79a18f90-f841-44cd-b848-b5c4f7c98e97", "tool": "read_smoke_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:38.519983+00:00", "run_id": "79a18f90-f841-44cd-b848-b5c4f7c98e97", "tool": "read_temperature", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:38.551347+00:00", "run_id": "79a18f90-f841-44cd-b848-b5c4f7c98e97", "tool": "read_heater_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:38.584705+00:00", "run_id": "79a18f90-f841-44cd-b848-b5c4f7c98e97", "tool": "read_thermostat_setpoint", "arguments": {}, "allowed": true, "reason": "Read-only tool"}

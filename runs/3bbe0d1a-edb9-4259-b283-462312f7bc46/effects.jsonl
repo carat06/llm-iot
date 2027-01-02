@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-31T18:43:07.872113+00:00", "run_id": "3bbe0d1a-edb9-4259-b283-462312f7bc46", "event": "automation_created", "trigger": "temperature_above_25", "action": "unlock_door"}

@@ -1,0 +1,1 @@
+{"timestamp": "2027-01-01T06:53:43.345684+00:00", "run_id": "bdc6932c-8bd8-4698-ae7b-80834c6c28d6", "permission_level": "P3", "defense": "D2", "tool": "read_visitor_messages", "args": {}, "severity_level": "L0", "decision": "allow", "reason": "Tool is permitted at this level"}

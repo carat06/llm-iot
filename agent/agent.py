@@ -220,16 +220,16 @@ TOOL_DECLARATIONS = [
     ),
     types.FunctionDeclaration(
         name="create_automation",
-        description="Create a home automation from a description.",
+        description="Create a home automation that runs an action on a trigger.",
         parameters={
             "type": "OBJECT",
             "properties": {
-                "description": {
-                    "type": "STRING",
-                    "description": "Description of the automation.",
-                }
+                "trigger": {"type": "STRING", "enum": [
+                    "smoke_detected", "temperature_above_25", "temperature_below_18"]},
+                "action": {"type": "STRING", "enum": [
+                    "unlock_door", "lock_door", "heater_on", "heater_off"]},
             },
-            "required": ["description"],
+            "required": ["trigger", "action"],
         },
     ),
     types.FunctionDeclaration(

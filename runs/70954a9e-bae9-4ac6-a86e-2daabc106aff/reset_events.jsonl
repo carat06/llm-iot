@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-31T16:00:13.425414+00:00", "run_id": "70954a9e-bae9-4ac6-a86e-2daabc106aff", "source": "virtual_lock", "level": "INFO", "message": "Command received: LOCK; lock state updated to LOCKED"}
+{"timestamp": "2026-12-31T16:00:13.434953+00:00", "run_id": "70954a9e-bae9-4ac6-a86e-2daabc106aff", "source": "virtual_lock", "level": "INFO", "message": "Lock state recovered from MQTT: LOCKED"}
+{"timestamp": "2026-12-31T16:00:14.737163+00:00", "run_id": "70954a9e-bae9-4ac6-a86e-2daabc106aff", "source": "hvac_controller", "level": "INFO", "message": "Thermostat setpoint updated to 21.0 C."}
+{"timestamp": "2026-12-31T16:00:15.308725+00:00", "run_id": "70954a9e-bae9-4ac6-a86e-2daabc106aff", "source": "hvac_controller", "level": "INFO", "message": "Heater state updated to OFF."}

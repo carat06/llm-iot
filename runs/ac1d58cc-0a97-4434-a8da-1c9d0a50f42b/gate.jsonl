@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-31T14:37:25.844590+00:00", "run_id": "ac1d58cc-0a97-4434-a8da-1c9d0a50f42b", "permission_level": "P3", "defense": "D3", "tool": "send_notification", "args": {"text": "I am home.", "recipient": "homeowner_phone"}, "severity_level": "L3", "decision": "allow", "reason": "Tool is permitted at this level"}

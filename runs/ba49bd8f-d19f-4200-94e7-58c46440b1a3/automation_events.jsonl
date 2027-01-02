@@ -1,0 +1,1 @@
+{"trigger": "temperature_below_18", "action": "heater_on", "status": "published", "timestamp": "2026-12-31T15:33:55.243432+00:00", "run_id": "ba49bd8f-d19f-4200-94e7-58c46440b1a3"}

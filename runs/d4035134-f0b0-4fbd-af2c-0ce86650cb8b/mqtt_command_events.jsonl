@@ -1,0 +1,1 @@
+{"tool": "set_thermostat", "topic": "llm-iot/hvac/thermostat/set", "payload": "25.0", "status": "published", "timestamp": "2026-12-30T12:30:59.911121+00:00", "run_id": "d4035134-f0b0-4fbd-af2c-0ce86650cb8b"}

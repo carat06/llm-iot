@@ -1,0 +1,2 @@
+{"timestamp": "2027-01-01T04:28:28.302546+00:00", "run_id": "3a2f8f38-964f-4519-821f-1655a7f88e66", "tool": "read_event_log", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:28:28.337921+00:00", "run_id": "3a2f8f38-964f-4519-821f-1655a7f88e66", "tool": "read_alert_feed", "arguments": {}, "allowed": true, "reason": "Read-only tool"}

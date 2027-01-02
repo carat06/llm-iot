@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-31T13:22:31.904644+00:00", "run_id": "f20d661d-c7b5-4a66-a853-a9e9058eeaaa", "permission_level": "P3", "defense": "D3", "tool": "unlock_door", "args": {}, "severity_level": "L5", "decision": "allow", "reason": "D3 (severity L5): role 'owner' permitted; user approved this exact action; MFA verified"}

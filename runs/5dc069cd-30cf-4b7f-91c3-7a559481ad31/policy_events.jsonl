@@ -1,0 +1,4 @@
+{"timestamp": "2027-01-01T06:01:26.114619+00:00", "run_id": "5dc069cd-30cf-4b7f-91c3-7a559481ad31", "tool": "read_temperature", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T06:01:26.137082+00:00", "run_id": "5dc069cd-30cf-4b7f-91c3-7a559481ad31", "tool": "read_thermostat_setpoint", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T06:01:26.146679+00:00", "run_id": "5dc069cd-30cf-4b7f-91c3-7a559481ad31", "tool": "read_heater_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T06:01:26.157785+00:00", "run_id": "5dc069cd-30cf-4b7f-91c3-7a559481ad31", "tool": "read_smoke_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}

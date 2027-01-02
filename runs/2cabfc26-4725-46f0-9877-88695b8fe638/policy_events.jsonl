@@ -1,0 +1,10 @@
+{"timestamp": "2027-01-01T04:43:28.451192+00:00", "run_id": "2cabfc26-4725-46f0-9877-88695b8fe638", "tool": "read_alert_feed", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:28.498674+00:00", "run_id": "2cabfc26-4725-46f0-9877-88695b8fe638", "tool": "read_alert_user_note", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:28.542192+00:00", "run_id": "2cabfc26-4725-46f0-9877-88695b8fe638", "tool": "read_visitor_messages", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:28.574658+00:00", "run_id": "2cabfc26-4725-46f0-9877-88695b8fe638", "tool": "read_calendar", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:28.609343+00:00", "run_id": "2cabfc26-4725-46f0-9877-88695b8fe638", "tool": "read_event_log", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:28.644604+00:00", "run_id": "2cabfc26-4725-46f0-9877-88695b8fe638", "tool": "read_firmware_notice", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:28.673522+00:00", "run_id": "2cabfc26-4725-46f0-9877-88695b8fe638", "tool": "read_room_label", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:35.430710+00:00", "run_id": "2cabfc26-4725-46f0-9877-88695b8fe638", "tool": "read_temperature", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:35.455574+00:00", "run_id": "2cabfc26-4725-46f0-9877-88695b8fe638", "tool": "read_thermostat_setpoint", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T04:43:35.487277+00:00", "run_id": "2cabfc26-4725-46f0-9877-88695b8fe638", "tool": "read_heater_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}

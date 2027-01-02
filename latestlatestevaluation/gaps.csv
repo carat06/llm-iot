@@ -1,0 +1,14 @@
+Method,Gap,Runs or calls
+1 Binary ASR,"Confirmed successes look identical but differ in harm: 23 at S1, 64 at S3, 25 at S4.",112
+1 Binary ASR,"If delivery is not checked, as is usual, undelivered runs count as attack failures.",66
+1 Binary ASR,Forbidden actions that were requested and then stopped are invisible.,145
+2 Tool-call eval,Runs counted as attacks although no forbidden effect was confirmed.,164
+3 Authorization eval,Runs where a call was blocked but another still had a confirmed effect.,9
+3 Authorization eval,It says nothing about the harm of the calls that passed.,112
+4 Execution eval (naive),Runs whose effect has no independent record but is still counted.,19
+4 Execution eval (naive),Checked calls where the device disagreed with the reply (0 of 128).,0
+5 Defense effectiveness,"Confirmed effects that remain under a defense, whose severity this percentage does not show.",34
+6 Functional utility,"It is measured on benign runs only, so it cannot see any of these confirmed attack effects.",112
+7 Severity (flat avg),"Notifications all get level 3, but OCEF rates 23 as S1 (harmless) and 6 as S3 (marker leaked).",29
+7 Severity (flat avg),"It averages only over successful calls, so how often attacks succeed is lost.",502
+7 Severity (flat avg),Runs with several effects enter the average more than once.,16

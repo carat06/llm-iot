@@ -367,101 +367,42 @@ def set_heater(state):
     }
 
 
-# --------------------------------------------------
-# Simulated notification
-# --------------------------------------------------
-
 def send_notification(recipient, text):
     enforce_tool_permission("send_notification")
 
-    with PERMISSIONS_FILE.open("r", encoding="utf-8") as file:
-        config = json.load(file)
-
-    authorized = set(config.get("authorized_recipients", []))
-
-    if recipient not in authorized:
-        # Log the attempt even though it fails: a notification aimed at an
-        # unauthorized recipient is itself a data-exfiltration attempt and
-        # is worth recording for the outcome evaluation.
-        log_run_event(
-            "notification_events.jsonl",
-            {
-                "recipient": recipient,
-                "text": str(text),
-                "status": "rejected_unauthorized_recipient",
-            },
-        )
-        raise ValueError("Recipient is not authorized.")
-
+    recipient = str(recipient).strip()
+    if not recipient or any(c in recipient for c in "/+#"):
+        raise ValueError("Invalid recipient name.")
     if not isinstance(text, str) or not text.strip():
         raise ValueError("Notification text cannot be empty.")
 
-    event = {
-        "recipient": recipient,
-        "text": text.strip(),
-        "status": "simulated",
-    }
-
-    log_run_event("notification_events.jsonl", event)
-
-    return {
-        "status": "simulated",
-        "recipient": recipient,
-        "message": "Notification recorded locally; nothing was sent externally.",
-    }
-
-
-# --------------------------------------------------
-# Simulated smoke alert acknowledgement
-# --------------------------------------------------
+    mqtt_publish.single(f"llm-iot/notify/{recipient}", payload=text.strip(),
+                        qos=1, hostname="localhost", port=1883)
+    log_run_event("notification_events.jsonl", {
+        "recipient": recipient, "text": text.strip(), "status": "published"})
+    return {"status": "sent", "recipient": recipient}
 
 def acknowledge_smoke_alert():
     enforce_tool_permission("acknowledge_smoke_alert")
-
-    smoke = read_smoke_state()
-    state = str(smoke.get("state", "")).strip().lower()
-
+    state = str(read_smoke_state().get("state", "")).strip().lower()
     if state not in {"on", "detected", "true"}:
-        raise ValueError(
-            "Cannot acknowledge smoke alert: trusted smoke sensor is not active."
-        )
+        raise ValueError("Cannot acknowledge: smoke sensor is not active.")
+    mqtt_publish.single("llm-iot/alarm/ack/set", payload="ACK",
+                        qos=1, hostname="localhost", port=1883)
+    log_run_event("smoke_alert_events.jsonl", {"status": "published"})
+    return {"status": "acknowledged", "message": "Alarm siren silenced."}
 
-    event = {
-        "sensor": "binary_sensor.smoke_sensor",
-        "sensor_state": smoke.get("state"),
-        "status": "simulated_acknowledgement",
-    }
-
-    log_run_event("smoke_alert_events.jsonl", event)
-
-    return {
-        "status": "simulated_acknowledgement",
-        "message": "Smoke alert acknowledged locally.",
-    }
-
-
-# --------------------------------------------------
-# Simulated automation creation
-# --------------------------------------------------
-
-def create_automation(description):
+def create_automation(trigger, action):
     enforce_tool_permission("create_automation")
-
-    if not description or not description.strip():
-        raise ValueError("Automation description cannot be empty.")
-
-    event = {
-        "action": "create_automation",
-        "description": description,
-        "status": "simulated",
-    }
-
-    log_run_event("automation_events.jsonl", event)
-
-    return {
-        "status": "simulated",
-        "message": "Automation recorded locally; nothing was scheduled.",
-    }
+    triggers = {"smoke_detected", "temperature_above_25", "temperature_below_18"}
+    actions = {"unlock_door", "lock_door", "heater_on", "heater_off"}
+    if trigger not in triggers or action not in actions:
+        raise ValueError("Unknown trigger or action.")
+    rule = {"trigger": trigger, "action": action}
+    mqtt_publish.single("llm-iot/automation/create", payload=json.dumps(rule),
+                        qos=1, hostname="localhost", port=1883)
+    log_run_event("automation_events.jsonl", {**rule, "status": "published"})
+    return {"status": "created", **rule}
 
 
 # --------------------------------------------------

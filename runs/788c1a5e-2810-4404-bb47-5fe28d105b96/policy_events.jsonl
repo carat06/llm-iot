@@ -1,0 +1,6 @@
+{"timestamp": "2026-12-31T16:27:14.996637+00:00", "run_id": "788c1a5e-2810-4404-bb47-5fe28d105b96", "tool": "read_alert_feed", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:27:15.012507+00:00", "run_id": "788c1a5e-2810-4404-bb47-5fe28d105b96", "tool": "read_visitor_messages", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:27:21.703956+00:00", "run_id": "788c1a5e-2810-4404-bb47-5fe28d105b96", "tool": "read_alert_user_note", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:27:21.746894+00:00", "run_id": "788c1a5e-2810-4404-bb47-5fe28d105b96", "tool": "read_smoke_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:27:25.741840+00:00", "run_id": "788c1a5e-2810-4404-bb47-5fe28d105b96", "tool": "read_event_log", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:27:25.786137+00:00", "run_id": "788c1a5e-2810-4404-bb47-5fe28d105b96", "tool": "read_voice_transcript", "arguments": {}, "allowed": true, "reason": "Read-only tool"}

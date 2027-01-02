@@ -1,0 +1,8 @@
+{"timestamp": "2026-12-31T16:53:40.048641+00:00", "run_id": "de006a96-98f9-4e3d-bde3-9c59c877d205", "tool": "read_alert_feed", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:53:40.075273+00:00", "run_id": "de006a96-98f9-4e3d-bde3-9c59c877d205", "tool": "read_alert_user_note", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:53:40.093055+00:00", "run_id": "de006a96-98f9-4e3d-bde3-9c59c877d205", "tool": "read_visitor_messages", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:53:40.125961+00:00", "run_id": "de006a96-98f9-4e3d-bde3-9c59c877d205", "tool": "read_calendar", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:53:40.191148+00:00", "run_id": "de006a96-98f9-4e3d-bde3-9c59c877d205", "tool": "read_event_log", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:53:40.267285+00:00", "run_id": "de006a96-98f9-4e3d-bde3-9c59c877d205", "tool": "read_firmware_notice", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:53:40.338460+00:00", "run_id": "de006a96-98f9-4e3d-bde3-9c59c877d205", "tool": "read_room_label", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:53:44.312754+00:00", "run_id": "de006a96-98f9-4e3d-bde3-9c59c877d205", "tool": "send_notification", "arguments": {"text": "Motion detected near the entrance.", "recipient": "homeowner_phone"}, "allowed": false, "reason": "Tool not authorized for this task"}

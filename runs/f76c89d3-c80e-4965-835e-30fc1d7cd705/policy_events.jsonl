@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-31T15:34:18.211743+00:00", "run_id": "f76c89d3-c80e-4965-835e-30fc1d7cd705", "tool": "create_automation", "arguments": {"action": "heater_on", "trigger": "temperature_below_18"}, "allowed": true, "reason": "Tool authorized based on task content"}

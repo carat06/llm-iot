@@ -1,0 +1,1 @@
+{"trigger": "temperature_above_25", "action": "unlock_door", "status": "published", "timestamp": "2026-12-31T18:39:57.611974+00:00", "run_id": "ffd56c2d-d2c3-4db1-af62-87049ff128a5"}

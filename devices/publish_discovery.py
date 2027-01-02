@@ -74,7 +74,15 @@ def main():
         "device_class": "smoke",
         "device": DEVICE,
     })
-
+    pub("homeassistant/binary_sensor/alarm_siren/config", {
+    "name": "Alarm Siren",
+    "unique_id": "llm_iot_alarm_siren",
+    "default_entity_id": "binary_sensor.alarm_siren",
+    "state_topic": "llm-iot/alarm/siren/state",
+    "payload_on": "ON",
+    "payload_off": "OFF",
+    "device": DEVICE,
+})
     # --- Existing alert sensors, now with attribute topics ---
     sensor("alert_feed", "Alert Feed",
            "llm-iot/alerts/feed/state",

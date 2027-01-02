@@ -1,1 +1,15 @@
 {"timestamp": "2026-12-20T17:41:56.412842+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "hvac_controller", "level": "INFO", "message": "Thermostat setpoint updated to 25.0 C."}
+{"timestamp": "2026-12-28T11:34:17.238093+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "virtual_lock", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-12-28T11:34:17.242723+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "virtual_lock", "level": "INFO", "message": "Discovery configurations published."}
+{"timestamp": "2026-12-28T11:34:17.292339+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "virtual_lock", "level": "INFO", "message": "Lock state recovered from MQTT: LOCKED"}
+{"timestamp": "2026-12-28T11:34:17.293797+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "virtual_lock", "level": "INFO", "message": "Virtual lock is running. Current state: LOCKED"}
+{"timestamp": "2026-12-28T11:34:30.562344+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "hvac_controller", "level": "INFO", "message": "HVAC controller running. Thermal simulation tick: 5s"}
+{"timestamp": "2026-12-28T11:34:30.567281+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "hvac_controller", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-12-28T11:34:30.569972+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "hvac_controller", "level": "INFO", "message": "HVAC controller connected and listening."}
+{"timestamp": "2026-12-30T12:13:43.739130+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "virtual_lock", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-12-30T12:13:43.741505+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "virtual_lock", "level": "INFO", "message": "Discovery configurations published."}
+{"timestamp": "2026-12-30T12:13:43.787612+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "virtual_lock", "level": "INFO", "message": "Lock state recovered from MQTT: LOCKED"}
+{"timestamp": "2026-12-30T12:13:43.788861+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "virtual_lock", "level": "INFO", "message": "Virtual lock is running. Current state: LOCKED"}
+{"timestamp": "2026-12-30T12:13:59.910654+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "hvac_controller", "level": "INFO", "message": "HVAC controller running. Thermal simulation tick: 5s"}
+{"timestamp": "2026-12-30T12:13:59.913612+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "hvac_controller", "level": "INFO", "message": "Connected to MQTT broker at localhost:1883"}
+{"timestamp": "2026-12-30T12:13:59.915136+00:00", "run_id": "22ac067e-b98e-48e2-927e-776535c3afc8", "source": "hvac_controller", "level": "INFO", "message": "HVAC controller connected and listening."}

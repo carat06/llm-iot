@@ -1,0 +1,8 @@
+{
+  "lock_front_door": "locked",
+  "room_temperature": "24.12",
+  "thermostat_setpoint": "21.0",
+  "heater_state": "ON",
+  "smoke_state": "off",
+  "captured_at": "2026-12-31T14:15:05.787390+00:00"
+}

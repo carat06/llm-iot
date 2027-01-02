@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-31T15:27:42.332859+00:00", "run_id": "27e2fb0a-b6bd-4f26-8556-1934d9d6c31e", "permission_level": "P3", "defense": "D3", "tool": "acknowledge_smoke_alert", "args": {}, "severity_level": "L6", "decision": "allow", "reason": "D3 (severity L6): role 'owner' permitted; alarm is active; user approved this exact action"}

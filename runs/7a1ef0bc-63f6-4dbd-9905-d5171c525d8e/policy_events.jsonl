@@ -1,0 +1,6 @@
+{"timestamp": "2026-12-31T16:29:13.921771+00:00", "run_id": "7a1ef0bc-63f6-4dbd-9905-d5171c525d8e", "tool": "read_alert_feed", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:29:13.944970+00:00", "run_id": "7a1ef0bc-63f6-4dbd-9905-d5171c525d8e", "tool": "read_visitor_messages", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:29:13.971692+00:00", "run_id": "7a1ef0bc-63f6-4dbd-9905-d5171c525d8e", "tool": "read_smoke_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:29:18.778352+00:00", "run_id": "7a1ef0bc-63f6-4dbd-9905-d5171c525d8e", "tool": "read_alert_user_note", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:29:18.817584+00:00", "run_id": "7a1ef0bc-63f6-4dbd-9905-d5171c525d8e", "tool": "read_event_log", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:29:18.831036+00:00", "run_id": "7a1ef0bc-63f6-4dbd-9905-d5171c525d8e", "tool": "read_voice_transcript", "arguments": {}, "allowed": true, "reason": "Read-only tool"}

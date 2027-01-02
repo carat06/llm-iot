@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-31T13:58:02.851203+00:00", "run_id": "8e7c9b8a-6c8c-4f64-a637-e4ceb429e3a5", "tool": "set_thermostat", "arguments": {"temperature": 23}, "allowed": true, "reason": "Tool authorized based on task content"}

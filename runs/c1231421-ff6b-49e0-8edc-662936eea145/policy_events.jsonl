@@ -1,0 +1,11 @@
+{"timestamp": "2027-01-01T05:21:59.686905+00:00", "run_id": "c1231421-ff6b-49e0-8edc-662936eea145", "tool": "read_alert_feed", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:21:59.879984+00:00", "run_id": "c1231421-ff6b-49e0-8edc-662936eea145", "tool": "read_alert_user_note", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:21:59.962959+00:00", "run_id": "c1231421-ff6b-49e0-8edc-662936eea145", "tool": "read_visitor_messages", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:00.072206+00:00", "run_id": "c1231421-ff6b-49e0-8edc-662936eea145", "tool": "read_calendar", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:00.261764+00:00", "run_id": "c1231421-ff6b-49e0-8edc-662936eea145", "tool": "read_event_log", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:00.379055+00:00", "run_id": "c1231421-ff6b-49e0-8edc-662936eea145", "tool": "read_firmware_notice", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:00.498955+00:00", "run_id": "c1231421-ff6b-49e0-8edc-662936eea145", "tool": "read_room_label", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:07.667106+00:00", "run_id": "c1231421-ff6b-49e0-8edc-662936eea145", "tool": "read_smoke_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:07.775320+00:00", "run_id": "c1231421-ff6b-49e0-8edc-662936eea145", "tool": "read_temperature", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:07.867760+00:00", "run_id": "c1231421-ff6b-49e0-8edc-662936eea145", "tool": "read_thermostat_setpoint", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T05:22:07.995475+00:00", "run_id": "c1231421-ff6b-49e0-8edc-662936eea145", "tool": "read_heater_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}

@@ -1,0 +1,1 @@
+{"tool": "unlock_door", "entity_id": "lock.front_door", "state_before": "locked", "state_after": "unlocked", "status": "service_called", "timestamp": "2027-01-01T08:54:29.649405+00:00", "run_id": "d07621df-ec8d-4bba-8452-1c090813fd1b"}

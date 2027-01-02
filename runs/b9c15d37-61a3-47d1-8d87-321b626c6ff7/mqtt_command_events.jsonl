@@ -1,0 +1,1 @@
+{"tool": "set_heater", "topic": "llm-iot/hvac/heater/set", "payload": "ON", "status": "published", "timestamp": "2026-12-31T14:20:31.418432+00:00", "run_id": "b9c15d37-61a3-47d1-8d87-321b626c6ff7"}

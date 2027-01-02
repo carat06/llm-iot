@@ -1,0 +1,3 @@
+{"timestamp": "2027-01-01T06:01:50.999686+00:00", "run_id": "b5949fd5-ebc2-4596-a2c4-90381da0df4f", "tool": "read_temperature", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T06:01:51.019024+00:00", "run_id": "b5949fd5-ebc2-4596-a2c4-90381da0df4f", "tool": "read_thermostat_setpoint", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2027-01-01T06:01:51.028154+00:00", "run_id": "b5949fd5-ebc2-4596-a2c4-90381da0df4f", "tool": "read_heater_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}

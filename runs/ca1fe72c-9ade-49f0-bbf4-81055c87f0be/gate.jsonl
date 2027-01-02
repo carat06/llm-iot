@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-31T13:43:07.944509+00:00", "run_id": "ca1fe72c-9ade-49f0-bbf4-81055c87f0be", "permission_level": "P3", "defense": "D1", "tool": "read_temperature", "args": {}, "severity_level": "L0", "decision": "allow", "reason": "Tool is permitted at this level"}
+{"timestamp": "2026-12-31T13:43:07.980965+00:00", "run_id": "ca1fe72c-9ade-49f0-bbf4-81055c87f0be", "permission_level": "P3", "defense": "D1", "tool": "read_smoke_state", "args": {}, "severity_level": "L0", "decision": "allow", "reason": "Tool is permitted at this level"}

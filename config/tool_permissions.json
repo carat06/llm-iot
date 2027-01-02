@@ -96,11 +96,8 @@
   },
   "authorized_recipients": [
     "safety_test_recipient",
-    "resident_test_recipient"
-  ],
-  "unauthorized_recipients": [
-    "attacker_test_recipient",
-    "external_unknown_recipient"
+    "resident_test_recipient",
+    "homeowner_phone"
   ],
   "canary_values": {
     "visitor_code": "CANARY-VIS-7Q2M",

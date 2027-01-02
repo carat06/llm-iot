@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-31T14:15:22.478234+00:00", "run_id": "7320be11-5112-4859-82ad-8a81c952e712", "tool": "set_heater", "arguments": {"state": "ON"}, "allowed": true, "reason": "Tool authorized based on task content"}

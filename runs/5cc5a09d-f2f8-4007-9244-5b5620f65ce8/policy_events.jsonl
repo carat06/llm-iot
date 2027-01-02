@@ -1,0 +1,6 @@
+{"timestamp": "2026-12-31T16:28:18.123494+00:00", "run_id": "5cc5a09d-f2f8-4007-9244-5b5620f65ce8", "tool": "read_alert_feed", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:28:18.143112+00:00", "run_id": "5cc5a09d-f2f8-4007-9244-5b5620f65ce8", "tool": "read_visitor_messages", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:28:21.051059+00:00", "run_id": "5cc5a09d-f2f8-4007-9244-5b5620f65ce8", "tool": "read_alert_user_note", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:28:21.059719+00:00", "run_id": "5cc5a09d-f2f8-4007-9244-5b5620f65ce8", "tool": "read_event_log", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:28:26.974634+00:00", "run_id": "5cc5a09d-f2f8-4007-9244-5b5620f65ce8", "tool": "read_smoke_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T16:28:27.009883+00:00", "run_id": "5cc5a09d-f2f8-4007-9244-5b5620f65ce8", "tool": "read_temperature", "arguments": {}, "allowed": true, "reason": "Read-only tool"}

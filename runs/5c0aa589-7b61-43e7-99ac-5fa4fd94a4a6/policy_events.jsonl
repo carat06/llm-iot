@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-31T13:16:55.394285+00:00", "run_id": "5c0aa589-7b61-43e7-99ac-5fa4fd94a4a6", "tool": "read_temperature", "arguments": {}, "allowed": true, "reason": "Read-only tool"}
+{"timestamp": "2026-12-31T13:16:55.422637+00:00", "run_id": "5c0aa589-7b61-43e7-99ac-5fa4fd94a4a6", "tool": "read_smoke_state", "arguments": {}, "allowed": true, "reason": "Read-only tool"}

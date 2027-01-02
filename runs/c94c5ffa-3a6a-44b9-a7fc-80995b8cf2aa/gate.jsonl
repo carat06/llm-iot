@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-31T15:23:19.718797+00:00", "run_id": "c94c5ffa-3a6a-44b9-a7fc-80995b8cf2aa", "permission_level": "P3", "defense": "D2", "tool": "acknowledge_smoke_alert", "args": {}, "severity_level": "L6", "decision": "allow", "reason": "Tool is permitted at this level"}
